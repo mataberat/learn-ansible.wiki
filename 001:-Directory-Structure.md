@@ -3,6 +3,13 @@
 The directory structure of this repository is separate every file as their usage. I separate the `config files`, `playbooks`, `roles` and `inventories`. Because I hope that it will make it easier to understand and manage the repository.
 
 ## Description of Directory
+
+`platform` is a directory for store Vagrantfile that I will use for testing the deployment on my local machine. The vagrant machine doesn't run an ansible provisioning at the first booting. It just run a provisioning from a bash script written on `user-bootstrap.sh` script.
+
+`provisioning` is a directory for store my `ansible config`, `inventory`, `playbook`, and `roles`.
+
+`provisioning/ansible-cfg/` is a directory for store my ansible config file. This ansible config is an information of where is the inventory, roles, and vault file is stored. I separate this because there will be many config if I want to test the playbook for deploy on different machine group.
+
 ### Project tree
  * platform
    * default-test
