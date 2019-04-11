@@ -10,6 +10,12 @@ The directory structure of this repository is separate every file as their usage
 
 `provisioning/ansible-cfg/` is a directory for store my ansible config file. This ansible config is an information of where is the inventory, roles, and vault file is stored. I separate this because there will be many config if I want to test the playbook for deploy on different machine group.
 
+`provisioning/inventory` is a directory for store my inventory. I separated the inventory into `group_vars` (will be use `host_vars` soon).
+
+`provisioning/roles` is a directory for store my ansible roles.
+
+`ssh` is a directory for storing my sample of ssh pubkey that will be used by `user-management` role.
+
 ### Project tree
  * platform
    * default-test
