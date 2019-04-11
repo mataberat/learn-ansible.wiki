@@ -4,15 +4,15 @@ The directory structure of this repository is separate every file as their usage
 
 ## Description of Directory
 
-`platform` is a directory for store Vagrantfile that I will use for testing the deployment on my local machine. The vagrant machine doesn't run an ansible provisioning at the first booting. It just run a provisioning from a bash script written on `user-bootstrap.sh` script.
+`platform` is a directory for store Vagrantfile that I will use for testing the deployment on my local machine. The vagrant machine doesn't run an ansible provisioning at the first booting. It just runs provisioning from a bash script written on `user-bootstrap.sh` script.
 
 `provisioning` is a directory for store my `ansible config`, `inventory`, `playbook`, and `roles`.
 
-`provisioning/ansible-cfg/` is a directory for store my ansible config file. This ansible config is an information of where is the inventory, roles, and vault file is stored. I separate this because there will be many config if I want to test the playbook for deploy on different machine group.
+`provisioning/ansible-cfg/` is a directory for store my ansible config file. This ansible config is information of where is the inventory, roles, and vault file is stored. I separate this because there will be many configs if I want to test the playbook to deploy on different machine group.
 
-`provisioning/inventory` is a directory for store my inventory. I separated the inventory into `group_vars` (will be use `host_vars` soon).
+`provisioning/inventory` is a directory for storing my inventory. I separated the inventory into `group_vars` (will be using `host_vars` soon).
 
-`provisioning/roles` is a directory for store my ansible roles.
+`provisioning/roles` is a directory for storing my ansible roles.
 
 `ssh` is a directory for storing my sample of ssh pubkey that will be used by `user-management` role.
 
